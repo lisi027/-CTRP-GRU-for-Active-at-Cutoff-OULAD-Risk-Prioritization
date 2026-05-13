@@ -1,0 +1,16 @@
+{
+  "experiment_id": "CURR001_gru_curriculum_active_week04_seed100",
+  "target_window": "week04",
+  "model": "gru",
+  "seed": 100,
+  "stage_epochs": 6,
+  "target_epochs": 20,
+  "batch_size": 512,
+  "hidden_dim": 64,
+  "num_layers": 1,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 6
+}
+
